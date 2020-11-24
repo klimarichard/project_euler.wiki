@@ -14,7 +14,7 @@ There exists exactly one Pythagorean triplet for which `a + b + c = 1000`.\
 Find the product `abc`.
 
 ## Analysis
-When first attempting to solve this problem with brute force solution, I had to restart my Ubuntu with the Linux magic *SysRq key* and *REISUB*. So I was looking for a way to make the search space smaller.
+When first attempting to solve this problem with brute force, it took over 20 seconds to give the result. So I was looking for a way to make the search space smaller.
 
 Firstly, it is sufficient to search only for a tuple of `a` and `b` since `c` has to be `n - (a + b)`, where `n` is the desired sum of the triplet. Secondly, from triangle inequality and properties of Pythagorean triangles, we know that `a < b < c` and therefore `a < n/3` and `a < b < n/2`.
 
