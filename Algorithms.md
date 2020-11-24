@@ -1,0 +1,3 @@
+I made the decision to put reusable algorithms I used throughout the solutions in a separate file. These include **mathematical algorithms**, e.g. the *sieve of Eratosthenes*, *greatest common divisor* algorithm, etc., **list algorithms**, e.g. if there are only *distinct elements* in the list, finding *product of elements*, etc., or **generators**, e.g. *natural numbers* generator or *Fibonacci numbers* generator.
+
+The [`README`](https://github.com/klimarichard/project_euler/blob/master/src/README.md "Algorithms README") file contains more detailed information and implementation of the algorithms and generators. 
