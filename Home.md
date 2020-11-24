@@ -4,4 +4,4 @@ The purpose of this Wiki page is to provide further information about my solutio
 
 My solutions are written in Python, but I will try to explain the ideas, so that it would be possible to solve the problems in any programming language.
 
-*Note: The solution itself will not be printed in any of the descriptions. You can, however, see them when you run the script.*
+***Note:** The solution itself will not be printed in any of the descriptions. You can, however, see them when you run the script.*
