@@ -34,9 +34,12 @@ What is the greatest product of four adjacent numbers in the same direction
 (up, down, left, right, or diagonally) in the `20×20` grid?
 
 ## Analysis
-This problem is similar to [Problem 8](https://github.com/klimarichard/project_euler/wiki/Problem-8-(Largest-product-in-a-series) "Problem 8 Wiki"), so as well as with that problem, the hardest thing was to get the big grid correctly into the source code. The description says _"in the same direction (up, down, left, right, or diagonally)"_, but for our case, up is the same as down and left is the same as right, so we only need to try 4 directions - down, right, down and right diagonally and down and left diagonally.
+This problem is similar to [Problem 8][problem8], so as well as with that problem, the hardest thing was to get the big grid correctly into the source code. The description says _"in the same direction (up, down, left, right, or diagonally)"_, but for our case, up is the same as down and left is the same as right, so we only need to try 4 directions - down, right, down and right diagonally and down and left diagonally.
 
 ## Solution
-[11_largest_product_in_a_grid](https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/11_largest_product_in_a_grid.py "Solution to Problem 11")
+[11_largest_product_in_a_grid][1]
 
 **Runtime:** `2.41 ms`
+
+[1]: https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/11_largest_product_in_a_grid.py "Solution to Problem 11"
+[problem8]: https://github.com/klimarichard/project_euler/wiki/Problem-8-(Largest-product-in-a-series) "Problem 8 Wiki"
