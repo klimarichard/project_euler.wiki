@@ -13,6 +13,8 @@ four million, find the sum of the even-valued terms.
 This problem marks the first use of a generator in my solution. I have written a generator for Fibonacci numbers and if the next generated number is even, we add it into the sum.
 
 ## Solution
-[02_even_fibonnaci_numbers.py](https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/02_even_fibonacci_numbers.py "Solution to Problem 2")
+[02_even_fibonnaci_numbers.py][1]
 
 **Runtime:** `0.02 ms`
+
+[1]: https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/02_even_fibonacci_numbers.py "Solution to Problem 2"
