@@ -21,6 +21,8 @@ Firstly, it is sufficient to search only for a tuple of `a` and `b` since `c` ha
 These restrictions on the search space make the solution run in reasonable (but still not optimal) time. Even after several hours thinking about more restrictions, I didn't find any, that would make the solution faster.
 
 ## Solution
-[09_special_pythagorean_triplet.py](https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/09_special_pythagorean_triplet.py "Solution to Problem 9")
+[09_special_pythagorean_triplet.py][1]
 
 **Runtime:** `15.7 ms`
+
+[1]: https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/09_special_pythagorean_triplet.py "Solution to Problem 9"
