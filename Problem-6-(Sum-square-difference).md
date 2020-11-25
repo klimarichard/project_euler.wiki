@@ -21,6 +21,8 @@ natural numbers and the square of the sum.
 The solution to this problem is rather straightforward, I wrote two helper functions that find the sum of squares and square of the sum respectively and printed out the difference of their respective outputs.
 
 ## Solution
-[06_sum_square_difference.py](https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/06_sum_squarre_difference.py "Solution to Problem 6")
+[06_sum_square_difference.py][1]
 
 **Runtime:** `0.02 ms`
+
+[1]: https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/06_sum_squarre_difference.py "Solution to Problem 6"
