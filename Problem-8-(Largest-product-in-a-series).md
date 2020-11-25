@@ -32,6 +32,8 @@ the greatest product. What is the value of this product?
 The hardest thing in this problem was to copy the large number to the source code. Then it was pretty straightforward. However, in order to find a more general solution I wrote a function that finds maximum of products of `n` adjacent numbers.
 
 ## Solution
-[08_largest_product_in_a_series.py](https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/08_largest_product_in_a_series.py "Solution to Problem 8")
+[08_largest_product_in_a_series.py][1]
 
 **Runtime:** `1.83 ms`
+
+[1]: https://github.com/klimarichard/project_euler/blob/master/src/problems_1-25/08_largest_product_in_a_series.py "Solution to Problem 8"
